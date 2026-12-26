@@ -1,6 +1,6 @@
 # Source Recall Flashcards v0.2.0
 
-**[⬇ Download latest ZIP / 一键下载最新版](https://github.com/linx891/source-recall-flashcards/raw/main/source-recall-flashcards-v0.2.0.zip)**
+**[⬇ Download latest ZIP / 一键下载最新版](https://github.com/linx891/source-recall-flashcards/releases/download/v0.2.0/source-recall-flashcards-v0.2.0.zip)**
 
 Study what your course actually teaches. Give Codex your learning outline and selected lecture materials; generate focused recall cards with exact source pages, a learning-objective map, and an explicit list of missing objectives. Answer first, then reveal the original page and request feedback.
 
@@ -28,4 +28,4 @@ Requires Codex and Node.js 22+. PDF viewing uses the local starter; PPT/PPTX mus
 
 All 36 automated tests passed from the extracted v0.2 ZIP, including the 26 previous tests, new syllabus mapping and gap validation, rejection of an invalid deck through the register helper, actual loopback HTTP bootstrap and PDF source extraction, and non-destructive guarded upgrade. A separate fresh v0.1.0 starter upgraded successfully, preserved a test progress file, and re-running was idempotent. Tests used original synthetic study fixtures on Linux/Node 24.24.0. A full visual browser session and live Codex authentication/inference were **not** rerun; student outcomes and real-world use remain unverified. No personal slides, saved decks, credentials or progress in the ZIP.
 
-[Previous v0.1.0 release / 旧版](https://github.com/linx891/source-recall-flashcards/releases/tag/v0.1.0) · [Previous ZIP / 旧版下载](https://github.com/linx891/source-recall-flashcards/releases/download/v0.1.0/source-recall-flashcards.zip)
+[v0.2.0 release notes / 新版说明](https://github.com/linx891/source-recall-flashcards/releases/tag/v0.2.0) · [Previous v0.1.0 release / 旧版](https://github.com/linx891/source-recall-flashcards/releases/tag/v0.1.0) · [Previous ZIP / 旧版下载](https://github.com/linx891/source-recall-flashcards/releases/download/v0.1.0/source-recall-flashcards.zip)
