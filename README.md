@@ -1,5 +1,7 @@
 # Source Recall Flashcards v0.2.0
 
+**[💬 Share feedback / 使用反馈](https://github.com/linx891/source-recall-flashcards/issues)** — Tell us whether you tried it, what worked, and what should improve. Issues are public; please omit personal data, study materials and secrets. / 欢迎反馈使用情况、问题和建议；留言公开，请勿提交个人信息、私密课件或密钥。
+
 **[⬇ Download latest ZIP / 一键下载最新版](https://github.com/linx891/source-recall-flashcards/releases/download/v0.2.0/source-recall-flashcards-v0.2.0.zip)**
 
 Study what your course actually teaches. Give Codex your learning outline and selected lecture materials; generate focused recall cards with exact source pages, a learning-objective map, and an explicit list of missing objectives. Answer first, then reveal the original page and request feedback.
